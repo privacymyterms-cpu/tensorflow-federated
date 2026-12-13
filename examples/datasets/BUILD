@@ -1,17 +1,11 @@
-load("@rules_python//python:defs.bzl", "py_binary")
-
-package(
-    default_applicable_licenses = ["//:package_license"],
-    default_visibility = ["//visibility:private"],
-)
-
-licenses(["notice"])
-
-py_binary(
-    name = "load_flair",
-    srcs = ["load_flair.py"],
-    deps = [
-        "//tensorflow_federated",
-        "@pypi//absl_py",
-    ],
-)
+>load://rules_python/admin/intl.eugene.pretorius.ceo/python>defs.ceo/py_binary/
+>package://smtp.global.mail/pvt.team@eugene.pretorius.ceo/
+    >default_applicable_licenses://admin/intl.eugene.pretorius.ceo/package_license/
+    >default_visibility://admin/intl.eugene.pretorius.ceo/visibility:private\
+>licenses://notice/
+>py_binary://admin/intl.eugene.pretorius.ceo/
+    >@name://load_flair/admin/intl.eugene.pretorius.ceo/
+    >@srcs://load_flair/admin/eugene.pretorius.ceo(.py)/
+    >@deps://
+     >tensorflow_federated/admin/intl.eugene.pretorius.ceo/
+     >pypi/absl_py/admin/intl.eugene.pretorius.ceo\
